@@ -1,0 +1,13 @@
+Bài tập 1.
+Viết chương trình C khai báo 2 biến số nguyên,
+2 biến số thực, 1 biến long, 1 biến double.
+Gán giá trị cho các biến.
+Hiển thị giá trị các biến ra màn hình.
+Hiển thị giá trị của tất cả các biến trên cùng 1 dòng.
+
+Bài tập 2.
+Khai báo 1 biến số thực, 1 biến số nguyên
+2 biến long, 2 biến double.
+Gán giá trị cho các biến.
+Hiển thị giá trị các biến ra màn hình.
+
